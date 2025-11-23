@@ -7,18 +7,17 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
-    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/style.css" />
 
     <title>Services – FastTech</title>
 </head>
 
 <body>
-
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <img src="/assets/images/logo.svg" class="img-fluid about-img" alt="" style="height: 45px;">
+                <img src="/assets/images/logo-white.svg" class="img-fluid about-img" alt="" style="height: 45px" />
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -27,56 +26,95 @@
 
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link fw-bold" href="index.html#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link fw-bold" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link fw-bold active" href="#">Services</a></li>
-                    <li class="nav-item"><a class="nav-link fw-bold" href="index.html#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link fw-bold" href="index.html#team">Team</a></li>
-                    <li class="nav-item"><a class="nav-link fw-bold" href="index.html#contactus">Contact Us</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="contactus.html">Contact Us</a>
+                    </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- Services Hero -->
-    <section id="services-hero" class="d-flex align-items-center text-center text-white" style="height: 50vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.4)), url('/assets/images/services-hero.jpg') center/cover no-repeat;">
-        <div class="container">
-            <h1 class="fw-bold display-3">Our Services</h1>
-            <p class="lead mt-3">Transforming ideas into powerful digital solutions</p>
+    <!-- Hero section -->
+    <section id="services-hero" class="d-flex align-items-center text-center text-white" style="
+        height: 50vh;
+        background: black;
+        position: relative;
+        overflow: hidden;
+      ">
+        <div style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: black;
+          pointer-events: none;
+        "></div>
+        <div class="container" style="position: relative; z-index: 1">
+            <h1 class="fw-bold display-3 animate1">Our Services</h1>
+            <p class="lead mt-3 animate2" style="font-weight: 300">
+                Transforming ideas into powerful digital solutions
+            </p>
         </div>
     </section>
 
-    <!-- Services Overview -->
-    <section class="section-padding bg-light">
+    <!-- Services Overview   -->
+    <section class="section-padding bg-black">
         <div class="container text-center">
             <h2 class="display-4 fw-bolder mb-4">What We Offer</h2>
             <div class="line mx-auto"></div>
-            <p class="text-muted mb-5">At FastTech, we provide a wide range of digital services to help your business grow.</p>
+            <p class="text-muted mb-5">
+                At FastTech, we provide a wide range of digital services to help your
+                business grow.
+            </p>
 
             <div class="row g-4">
-
                 <!-- Service 1 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="service-box p-4 shadow-sm rounded text-center">
+                    <div class="service-box p-4 text-center">
                         <div class="icon-box mb-3"><i class="ri-stack-fill"></i></div>
                         <h5 class="fw-bold">Web Development</h5>
-                        <p>Responsive websites designed to enhance your online presence.</p>
+                        <p>
+                            Responsive websites designed to enhance your online presence.
+                        </p>
                     </div>
                 </div>
 
                 <!-- Service 2 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="service-box p-4 shadow-sm rounded text-center">
-                        <div class="icon-box mb-3"><i class="ri-smartphone-fill"></i></div>
+                    <div class="service-box p-4 text-center">
+                        <div class="icon-box mb-3">
+                            <i class="ri-smartphone-fill"></i>
+                        </div>
                         <h5 class="fw-bold">App Development</h5>
-                        <p>Custom mobile apps for Android and iOS with seamless performance.</p>
+                        <p>
+                            Custom mobile apps for Android and iOS with seamless
+                            performance.
+                        </p>
                     </div>
                 </div>
 
                 <!-- Service 3 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="service-box p-4 shadow-sm rounded text-center">
-                        <div class="icon-box mb-3"><i class="ri-lightbulb-flash-fill"></i></div>
+                    <div class="service-box p-4 text-center">
+                        <div class="icon-box mb-3">
+                            <i class="ri-lightbulb-flash-fill"></i>
+                        </div>
                         <h5 class="fw-bold">Digital Strategy</h5>
                         <p>Comprehensive marketing strategies to boost your business.</p>
                     </div>
@@ -84,78 +122,315 @@
 
                 <!-- Service 4 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="service-box p-4 shadow-sm rounded text-center">
+                    <div class="service-box p-4 text-center">
                         <div class="icon-box mb-3"><i class="ri-cloud-line"></i></div>
                         <h5 class="fw-bold">Cloud Solutions</h5>
-                        <p>Secure and scalable cloud services to ensure your business runs smoothly.</p>
+                        <p>
+                            Secure and scalable cloud services to ensure your business runs
+                            smoothly.
+                        </p>
                     </div>
                 </div>
 
                 <!-- Service 5 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="service-box p-4 shadow-sm rounded text-center">
+                    <div class="service-box p-4 text-center">
                         <div class="icon-box mb-3"><i class="ri-brush-4-fill"></i></div>
                         <h5 class="fw-bold">UI/UX Design</h5>
-                        <p>Creative and user-friendly designs that enhance user engagement.</p>
+                        <p>
+                            Creative and user-friendly designs that enhance user engagement.
+                        </p>
                     </div>
                 </div>
 
                 <!-- Service 6 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="service-box p-4 shadow-sm rounded text-center">
+                    <div class="service-box p-4 text-center">
                         <div class="icon-box mb-3"><i class="ri-robot-line"></i></div>
                         <h5 class="fw-bold">AI & Automation</h5>
                         <p>Implement AI-powered solutions to increase efficiency.</p>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- Service Details / Feature Highlights -->
+    <!-- Our Process Section -->
     <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bolder mb-3">Our Service Process</h2>
+                <div class="line mx-auto"></div>
+                <p class="text-muted">
+                    We follow a proven methodology to ensure your project's success
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="icon-box mb-3">
+                        <span style="font-size: 32px; color: #dc2626; font-weight: bold">01</span>
+                    </div>
+                    <h5 class="fw-bold">Consultation</h5>
+                    <p class="text-muted">
+                        We understand your business needs and goals through detailed
+                        discussions.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="icon-box mb-3">
+                        <span style="font-size: 32px; color: #dc2626; font-weight: bold">02</span>
+                    </div>
+                    <h5 class="fw-bold">Planning</h5>
+                    <p class="text-muted">
+                        Our experts create a comprehensive roadmap tailored to your
+                        requirements.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="icon-box mb-3">
+                        <span style="font-size: 32px; color: #dc2626; font-weight: bold">03</span>
+                    </div>
+                    <h5 class="fw-bold">Development</h5>
+                    <p class="text-muted">
+                        We build your solution using cutting-edge technology and best
+                        practices.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="icon-box mb-3">
+                        <span style="font-size: 32px; color: #dc2626; font-weight: bold">04</span>
+                    </div>
+                    <h5 class="fw-bold">Delivery & Support</h5>
+                    <p class="text-muted">
+                        We deliver your project and provide ongoing support for optimal
+                        performance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    <section class="section-padding bg-black">
         <div class="container">
             <div class="row align-items-center g-5 mb-5">
                 <div class="col-lg-6">
-                    <img src="/assets/images/web-development.jpg" alt="Web Development" class="img-fluid rounded shadow-sm">
+                    <img src="/assets/images/web-dev.webp" alt="Web Development" class="img-fluid rounded shadow-sm" />
                 </div>
                 <div class="col-lg-6">
                     <h3 class="fw-bold mb-3">Custom Web Development</h3>
-                    <p>We craft tailor-made websites that perfectly align with your brand identity and business goals. From e-commerce platforms to corporate websites, our solutions are modern, scalable, and optimized for performance.</p>
+                    <p>
+                        We craft tailor-made websites that perfectly align with your brand
+                        identity and business goals. From e-commerce platforms to
+                        corporate websites, our solutions are modern, scalable, and
+                        optimized for performance.
+                    </p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Responsive
+                            Design
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>SEO
+                            Optimized
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>High
+                            Performance
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Security
+                            First
+                        </li>
+                    </ul>
                 </div>
             </div>
 
             <div class="row align-items-center g-5 mb-5 flex-lg-row-reverse">
                 <div class="col-lg-6">
-                    <img src="/assets/images/app-development.jpg" alt="App Development" class="img-fluid rounded shadow-sm">
+                    <img src="/assets/images/mobile-app.png" alt="App Development"
+                        class="img-fluid rounded shadow-sm" />
                 </div>
                 <div class="col-lg-6">
                     <h3 class="fw-bold mb-3">Mobile App Development</h3>
-                    <p>Our team develops intuitive and high-performing mobile applications for both Android and iOS platforms. We focus on smooth user experiences, fast performance, and scalable architecture.</p>
+                    <p>
+                        Our team develops intuitive and high-performing mobile
+                        applications for both Android and iOS platforms. We focus on
+                        smooth user experiences, fast performance, and scalable
+                        architecture.
+                    </p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Native &
+                            Cross-Platform
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>User-Centric
+                            Design
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>API
+                            Integration
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Continuous
+                            Support
+                        </li>
+                    </ul>
                 </div>
             </div>
 
             <div class="row align-items-center g-5 flex-lg-row">
                 <div class="col-lg-6">
-                    <img src="/assets/images/digital-strategy.jpg" alt="Digital Strategy" class="img-fluid rounded shadow-sm">
+                    <img src="/assets/images/digital-marketing.png" alt="Digital Strategy"
+                        class="img-fluid rounded shadow-sm" />
                 </div>
                 <div class="col-lg-6">
                     <h3 class="fw-bold mb-3">Digital Marketing & Strategy</h3>
-                    <p>We help brands grow with data-driven marketing campaigns, SEO optimization, and digital strategies that convert visitors into loyal customers.</p>
+                    <p>
+                        We help brands grow with data-driven marketing campaigns, SEO
+                        optimization, and digital strategies that convert visitors into
+                        loyal customers.
+                    </p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Data
+                            Analytics
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>SEO & SEM
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Social Media
+                            Management
+                        </li>
+                        <li class="mb-2">
+                            <i class="ri-check-double-line text-brand me-2"></i>Conversion
+                            Optimization
+                        </li>
+                    </ul>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Service Packages Section -->
+    <section class="section-padding bg-black">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bolder mb-3">Service Packages</h2>
+                <div class="line mx-auto"></div>
+                <p class="text-muted">
+                    Choose the package that fits your business needs
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box p-4" style="border: 2px solid #e5e7eb">
+                        <h5 class="fw-bold text-center mb-3">Starter</h5>
+                        <p class="text-center text-muted mb-4">
+                            Perfect for small businesses
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>Basic Setup
+                            </li>
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>3 Months Support
+                            </li>
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>Initial
+                                Deployment
+                            </li>
+                        </ul>
+                        <div class="text-center">
+                            <a href="#contactus" class="btn btn-brand">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box p-4" style="border: 3px solid #dc2626; transform: scale(1.05)">
+                        <span class="badge bg-brand mb-3">Popular</span>
+                        <h5 class="fw-bold text-center mb-3">Professional</h5>
+                        <p class="text-center text-muted mb-4">For growing businesses</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>Full Development
+                            </li>
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>12 Months Support
+                            </li>
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>Optimization &
+                                SEO
+                            </li>
+                        </ul>
+                        <div class="text-center">
+                            <a href="#contactus" class="btn btn-brand">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box p-4" style="border: 2px solid #e5e7eb">
+                        <h5 class="fw-bold text-center mb-3">Enterprise</h5>
+                        <p class="text-center text-muted mb-4">For large organizations</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>Custom Solutions
+                            </li>
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>24/7 Premium
+                                Support
+                            </li>
+                            <li class="mb-2">
+                                <i class="ri-check-line text-brand me-2"></i>Dedicated Team
+                            </li>
+                        </ul>
+                        <div class="text-center">
+                            <a href="#contactus" class="btn btn-brand">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding" style="background: black; position: relative; overflow: hidden">
+        <div style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: radial-gradient(
+            circle at 20% 50%,
+            rgba(31, 41, 55, 0.2) 0%,
+            transparent 50%
+          );
+          pointer-events: none;
+        "></div>
+        <div class="container text-center text-white" style="position: relative; z-index: 1">
+            <h2 class="display-4 fw-bold mb-3">Ready to Get Started?</h2>
+            <p class="lead mb-4">
+                Let's transform your business with our innovative digital solutions
+            </p>
+            <a href="contactus.html" class="btn btn-light btn-lg fw-bold">Start Your Project Today</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer bg-dark text-white pt-5 pb-3">
         <div class="container">
-
             <div class="row gy-4">
                 <div class="col-lg-4 col-md-6">
-                    <img src="/assets/images/logo-white.svg" style="height: 55px;" class="mb-3" alt="">
-                    <p class="text-white-50">FastTech delivers innovative digital solutions with passion and precision.</p>
+                    <img src="/assets/images/logo-white.svg" style="height: 55px" class="mb-3" alt="" />
+                    <p class="text-white-50">
+                        FastTech delivers innovative digital solutions with passion and
+                        precision.
+                    </p>
                     <div class="footer-social mt-3">
                         <a href="#"><i class="ri-facebook-fill"></i></a>
                         <a href="#"><i class="ri-instagram-fill"></i></a>
@@ -167,11 +442,11 @@
                 <div class="col-lg-2 col-md-6">
                     <h5 class="fw-bold mb-3">Quick Links</h5>
                     <ul class="list-unstyled footer-links">
-                        <li><a href="index.html#home">Home</a></li>
-                        <li><a href="index.html#services">Services</a></li>
-                        <li><a href="index.html#projects">Projects</a></li>
-                        <li><a href="index.html#team">Team</a></li>
-                        <li><a href="index.html#contactus">Contact Us</a></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="contactus.html">Contact Us</a></li>
                     </ul>
                 </div>
 
@@ -186,21 +461,29 @@
 
                 <div class="col-lg-3 col-md-6">
                     <h5 class="fw-bold mb-3">Join Newsletter</h5>
-                    <p class="text-white-50">Subscribe to receive updates and new offers.</p>
+                    <p class="text-white-50">
+                        Subscribe to receive updates and new offers.
+                    </p>
                     <form action="#">
                         <div class="input-group">
-                            <input type="email" class="form-control" placeholder="Email address">
+                            <input type="email" class="form-control" placeholder="Email address" />
                             <button class="btn btn-brand" type="submit">Go</button>
                         </div>
                     </form>
                 </div>
             </div>
 
-            <hr class="text-white-50 mt-4">
-            <div class="text-center text-white-50">© 2025 FastTech. All Rights Reserved.</div>
+            <hr class="text-white-50 mt-4" />
+            <div class="text-center text-white-50">
+                © 2025 FastTech. All Rights Reserved.
+            </div>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
